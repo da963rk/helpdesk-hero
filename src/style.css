@@ -1,0 +1,34 @@
+:root { color-scheme: light dark; --accent:#7a1f2b; --card:#8882; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 820px; padding: 16px; line-height: 1.5; }
+header h1 { margin-bottom: 0; }
+.sub { opacity: .75; margin-top: 4px; }
+.xp { font-weight: 700; color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+nav button, .option { padding: 10px 14px; border-radius: 10px; border: 1px solid #8886; background: transparent; color: inherit; cursor: pointer; font-size: 1rem; }
+nav button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.card { background: var(--card); border-radius: 14px; padding: 18px; }
+.category { font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; opacity: .7; }
+.options { display: grid; gap: 8px; margin-top: 14px; }
+.option { text-align: left; }
+.option.correct { outline: 3px solid #2e7d32; }
+.option.wrong { outline: 3px solid #b3261e; }
+.explain { margin-top: 14px; }
+[dir="rtl"] { text-align: right; }
+.next { margin-top: 14px; padding: 10px 18px; border-radius: 10px; border: 0; background: var(--accent); color: #fff; cursor: pointer; font-size: 1rem; }
+#glossary-search { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #8886; font-size: 1rem; margin-bottom: 12px; }
+.term { padding: 10px 4px; border-bottom: 1px solid #8884; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.term button { border: 0; background: transparent; cursor: pointer; font-size: 1.1rem; }
+#terminal-out { background: #111; color: #d6ffd6; font-family: ui-monospace, monospace; padding: 14px; border-radius: 12px; min-height: 220px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#terminal-form { display: flex; gap: 8px; align-items: center; margin-top: 10px; font-family: ui-monospace, monospace; }
+#terminal-in { flex: 1; padding: 10px; border-radius: 8px; border: 1px solid #8886; font-family: inherit; font-size: 1rem; }
+.hint { opacity: .7; font-size: .9rem; }
+footer { opacity: .65; font-size: .9rem; margin-top: 32px; }
+
+/* Always-visible language selector: Deutsch / English / العربية */
+.lang-switch { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 10px; }
+.lang-switch button { padding: 7px 14px; border-radius: 999px; border: 1px solid #8886; background: transparent; color: inherit; cursor: pointer; font-size: .95rem; }
+.lang-switch button.active { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 700; }
+/* Terminal stays left-to-right even in the Arabic RTL layout */
+#terminal-out, #terminal-form { direction: ltr; text-align: left; }
+[dir="rtl"] .option { text-align: right; }
