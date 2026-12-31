@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helpdesk Hero — IT, Deutsch und Englisch trainieren</title>
+<meta name="description" content="Lernspiel für arabischsprachige Menschen in der Vorbereitung auf eine Fachinformatiker-Ausbildung in Deutschland.">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <div class="lang-switch" role="group" aria-label="Language / Sprache / اللغة">
+    <button data-lang="de">Deutsch</button>
+    <button data-lang="en">English</button>
+    <button data-lang="ar" lang="ar">العربية</button>
+  </div>
+  <h1>🛟 Helpdesk Hero</h1>
+  <p class="sub" data-i18n="subtitle">IT · Fachdeutsch · Technical English — mit arabischen Erklärungen</p>
+  <p id="xp" class="xp">XP: 0</p>
+</header>
+
+<nav>
+  <button data-view="quiz" class="active" data-i18n="navQuiz">🎫 Tickets &amp; Fragen</button>
+  <button data-view="glossary" data-i18n="navGlossary">📖 Glossar</button>
+  <button data-view="terminal" data-i18n="navTerminal">⌨️ Terminal-Training</button>
+  <button data-view="about" data-i18n="navAbout">ℹ️ Über das Projekt</button>
+</nav>
+
+<main>
+  <section id="view-quiz">
+    <div id="quiz-box"><p data-i18n="loading">Lade Inhalte …</p></div>
+  </section>
+
+  <section id="view-glossary" hidden>
+    <input id="glossary-search" type="search" data-i18n-placeholder="glossarySearch"
+           placeholder="Begriff suchen — Deutsch, English, عربي …">
+    <div id="glossary-list"></div>
+  </section>
+
+  <section id="view-terminal" hidden>
+    <p id="terminal-task"></p>
+    <div id="terminal-out" aria-live="polite"></div>
+    <form id="terminal-form">
+      <span class="prompt">hero@helpdesk:~$</span>
+      <input id="terminal-in" autocomplete="off" autocapitalize="off" spellcheck="false"
+             data-i18n-placeholder="terminalPlaceholder" placeholder="Befehl eingeben, z. B. help">
+    </form>
+    <p class="hint" data-i18n="terminalHint">Sichere Simulation: Es wird nichts auf deinem Gerät verändert. Geprüft wird der Systemzustand, nicht ein exakter Text.</p>
+  </section>
+
+  <section id="view-about" hidden>
+    <h2 data-i18n="aboutTitle">Über Helpdesk Hero</h2>
+    <p data-i18n="aboutBody">Helpdesk Hero ist ein Lernspiel für arabischsprachige Menschen, die sich in Deutschland auf eine Ausbildung als Fachinformatiker/in (Systemintegration) vorbereiten: Helpdesk-Tickets, IT-Grundlagen, Fachdeutsch, technisches Englisch, ein Story-Modus über zwei Wochen, Mini-Spiele und Terminal-Training.</p>
+    <p data-i18n="aboutOrigin">Entstehung: Idee, Richtung und Tests von Kenan Alessa. Die technische Umsetzung entstand mit KI-Unterstützung (Muse / „Nori“). Das wird hier offen gesagt, damit das Projekt nicht als handgeschriebener Code dargestellt wird.</p>
+    <p data-i18n="aboutAudio">Aussprache: Dieses Repository enthält keine Audiodateien (Lizenzgründe). Die App nutzt die Sprachausgabe des Geräts, wenn eine deutsche oder englische Stimme vorhanden ist.</p>
+    <p data-i18n="aboutLang">Sprache: Oben kannst du jederzeit zwischen Deutsch, English und العربية wechseln. Die Auswahl wird gespeichert und bleibt nach dem Neuladen erhalten.</p>
+  </section>
+</main>
+
+<footer>
+  <p data-i18n="footer">Konzept &amp; Tests: Kenan Alessa · Umsetzung mit KI-Unterstützung · Keine Lizenz gewählt — siehe README</p>
+</footer>
+
+<script src="src/app.js"></script>
+</body>
+</html>
