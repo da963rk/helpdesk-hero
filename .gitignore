@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Environment and secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Pronunciation audio: generated via an unofficial edge-tts endpoint.
+# Excluded from this repository for licensing reasons; the app falls
+# back to device speechSynthesis instead.
+*.mp3
+*.wav
+*.ogg
+audio/
+public/audio/
+
+# Personal progress / exports / reports
+progress*.json
+backup*.json
+reports*.json
+*.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
